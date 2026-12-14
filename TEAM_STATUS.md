@@ -376,3 +376,11 @@ Aşağıdaki bloğu kopyalayıp **Kayıt Defteri'nin en altına** yapıştır ve
 - **Doğrulama:** 9–15 Kasım için 6 yanıt / 4,7; önceki hafta 21 / 4,4; toplam 31 / 4,4 — ham veriden elle hesaplananla aynı.
 - **Sıradaki adım:** "Yanıtlar" sütun sırası değişirse Haftalık Özet formülleri güncellenmeli.
 - **Commit:** (bu kayıt)
+
+### 2026-12-14 13:55 — bonartd (Claude Code)
+- **Durum:** Tamamlandı
+- **Dokunulan dosyalar:** `docs/ANKET_KURULUM.md`, `TEAM_STATUS.md` (+ anket e-tablosundaki "Haftalık Özet" sekmesi; depoda değil)
+- **Yapılan iş:** Kullanıcı isteğiyle Haftalık Özet sekmesi güncellendi: "Son 8 hafta" yerine anketin başladığı haftadan (2 Kasım) bu yana tüm haftalar (`SEQUENCE` + `COUNTIFS`/`BYROW`; her hafta kendiliğinden bir satır uzar), grafik bu aralığa bağlandı; dönem boyunca **bölümlere göre** yanıt/ortalama tablosu (`QUERY`, F30) eklendi; üstteki geçen/önceki hafta hücreleri doğrudan formüle çevrildi. Not: dizi içinde `AVERAGEIFS` çalışmıyor, haftalık ortalama `BYROW(LAMBDA)` ile. Ayrıca kullanıcıya masaüstünde tek sayfalık Word raporu hazırlandı (3 Kasım – 14 Aralık; Medya Merkezi personelinin 2 yanıtı hariç: 68 yanıt, ort. 4,1); rapor depoya eklenmedi.
+- **Doğrulama:** Haftalık değerler önceki tabloyla aynı (21/4,4 · 6/4,7 · 9/4,1 · 11/4,2 · 8/3,5 · 13/3,5); bölüm tablosu ham veriden hesaplananla aynı. Sekmenin görünümü tarayıcıda oturum kapalı olduğundan görülemedi.
+- **Sıradaki adım:** —
+- **Commit:** (bu kayıt)

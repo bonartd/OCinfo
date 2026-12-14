@@ -71,7 +71,9 @@ olarak indirilebilir.
 
 Tablonun ilk sekmesi **Haftalık Özet**: son tamamlanan haftanın (pazartesi–pazar) yanıt sayısı,
 ortalama puanı, önceki haftayla farkı, puan dağılımı, görüş yazan ve "şüpheli" sayısı, başından beri
-toplam/ortalama ve son 8 haftanın grafiği. Betik değil, yalnızca formüller kullanır (`TODAY()` ile
+toplam/ortalama, anketin başladığı haftadan (2 Kasım 2026) bu yana tüm haftalar (tablo + grafik, her hafta
+kendiliğinden uzar) ve dönem boyunca bölümlere göre yanıt sayısı ve ortalama ("Diğer: Mm" → Medya Merkezi
+(personel), diğer "Diğer: …" yanıtları → Diğer birimler). Betik değil, yalnızca formüller kullanır (`TODAY()` ile
 her açılışta güncellenir; pazartesi açınca yeni hafta görünür). Formüller "Yanıtlar" sayfasının
 sütun sırasına (A Tarih, D Puan, F Görüş, I Not) bağlıdır; sütunlar değişirse sayfa güncellenmelidir.
 Tablonun dili Türkçe olduğundan formüllerde ayırıcı `;`'dir. Görüş metinleri bu sayfada gösterilmez.
